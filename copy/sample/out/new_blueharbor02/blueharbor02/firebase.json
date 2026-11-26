@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "blueharbor02-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "blueharbor02-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "blueharbor02-00000"
+        }
+      }
+    }
+  }
+}

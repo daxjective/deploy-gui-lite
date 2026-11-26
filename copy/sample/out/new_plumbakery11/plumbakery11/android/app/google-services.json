@@ -1,0 +1,14 @@
+{
+  "project_info": {
+    "project_id": "plumbakery11-00000"
+  },
+  "client": [
+    {
+      "client_info": {
+        "android_client_info": {
+          "package_name": "com.example.plumbakery11"
+        }
+      }
+    }
+  ]
+}

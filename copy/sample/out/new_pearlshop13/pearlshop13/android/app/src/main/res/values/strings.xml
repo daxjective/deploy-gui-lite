@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">진주상회</string>
+  <string name="app_deeplink_scheme">pearlshop13</string>
+</resources>

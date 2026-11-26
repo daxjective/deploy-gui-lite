@@ -1,0 +1,14 @@
+{
+  "project_info": {
+    "project_id": "coralshop06-00000"
+  },
+  "client": [
+    {
+      "client_info": {
+        "android_client_info": {
+          "package_name": "com.example.coralshop06"
+        }
+      }
+    }
+  ]
+}

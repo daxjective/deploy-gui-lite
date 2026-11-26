@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">앰버델리</string>
+  <string name="app_deeplink_scheme">amberdeli05</string>
+</resources>

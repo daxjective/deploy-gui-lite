@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>화면 시안 고르기</title><style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--mute:#6b7385;--line:#e3e6ec;--ok:#1b7f3b;--okbg:#e5f5ea;--warn:#8a5a00;--warnbg:#fff3d6;--fail:#b3261e;--failbg:#fde7e5;--accent:#2a5bd7;--accentbg:#e8eefc}
+[data-theme=dark]{--bg:#12151c;--card:#1b2029;--ink:#e8ebf2;--mute:#97a0b3;--line:#2b3240;--ok:#6fd08c;--okbg:#17301f;--warn:#f0c46a;--warnbg:#3a2e14;--fail:#ff8f86;--failbg:#3d1d1b;--accent:#8fb0ff;--accentbg:#1d2a4a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+header h1{font-size:17px;margin:0;flex:1}.badge{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--accentbg);color:var(--accent)}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip{display:inline-block;font-size:13px;padding:1px 9px;border-radius:99px;white-space:nowrap}
+.ok{color:var(--ok);background:var(--okbg)}.warn{color:var(--warn);background:var(--warnbg)}.fail{color:var(--fail);background:var(--failbg)}
+.mute{color:var(--mute)}.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.note{padding:10px 20px;color:var(--mute);font-size:13px}
+</style>
+<header><h1>화면 시안 고르기</h1><span class="badge">시안 (가짜 데이터)</span><button id="t"></button></header><div style="max-width:820px;margin:0 auto;padding:20px"><p class="mute">번호를 골라 주세요. 고르기 전까지 실제 화면(창)은 만들지 않았어요. 시안마다 밝은/어두운 전환 버튼이 있어요.</p>
+<div class="card" style="padding:14px;margin-bottom:12px"><h3>1번 표 한 장형 <span class="chip ok">추천</span></h3><p><a href="01_표형.html">열어 보기</a></p>
+<p>장점: 지금 쓰는 GUI와 가장 비슷해 옮기기 쉽고, 샵이 많아도 한눈에 비교돼요. 오른쪽 '다음 할 일'로 판정에서 바로 실행까지 이어져요.<br>단점: 처음 보는 사람에게 "무엇부터 하지"를 알려주는 힘이 약해요.</p></div>
+<div class="card" style="padding:14px;margin-bottom:12px"><h3>2번 단계 흐름형</h3><p><a href="02_단계형.html">열어 보기</a></p>
+<p>장점: 재료→만들기→검사→폰→올리기 순서가 보여서 남이 써도 헤매지 않아요.<br>단점: 샵별로 비교하기는 불편하고, 단계가 바뀌면 화면 구조도 같이 바뀌어요.</p></div>
+<div class="card" style="padding:14px"><h3>3번 샵 카드형</h3><p><a href="03_카드형.html">열어 보기</a></p>
+<p>장점: 샵이 적을 때 보기 좋고 보기에 가장 부드러워요.<br>단점: 샵이 수십 개면 길어지고, 한 번에 여러 샵을 고르는 작업이 불편해요.</p></div>
+<p><b>추천: 1번.</b> 작업 대부분이 "여러 샵을 골라 한 번에 돌리고 실패한 것만 본다"라서 표가 가장 빠르고, 2번의 단계 안내는 맨 위에 한 줄로 얹어 합칠 수 있어요.</p></div><script>const b=document.getElementById('t');const m=matchMedia('(prefers-color-scheme: dark)');function s(d){document.documentElement.dataset.theme=d?'dark':'light';b.textContent=d?'☀ 밝게':'🌙 어둡게'}s(m.matches);b.onclick=()=>s(document.documentElement.dataset.theme!=='dark')</script></html>

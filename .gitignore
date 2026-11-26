@@ -1,0 +1,13 @@
+__pycache__/
+_work/
+.DS_Store
+*.bak
+*.pyc
+config.env.bak
+config.json
+copy/gui/__pycache__/
+copy/gui/logs/
+copy/gui/state.json
+copy/scripts/__pycache__/
+_캡처_이전/
+_구버전_단일csv/

@@ -1,0 +1,2 @@
+PRODUCT_BUNDLE_IDENTIFIER = com.example.sunnyfarm03;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.sunnyfarm03.RunnerTests;

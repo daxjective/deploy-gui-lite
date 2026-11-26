@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">자두베이커리</string>
+  <string name="app_deeplink_scheme">plumbakery11</string>
+</resources>

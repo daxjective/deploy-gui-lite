@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "apptemplate-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "apptemplate-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "apptemplate-00000"
+        }
+      }
+    }
+  }
+}

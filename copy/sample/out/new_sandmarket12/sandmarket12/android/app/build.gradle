@@ -1,0 +1,16 @@
+android {
+    namespace = "com.example.sandmarket12"
+    defaultConfig {
+        applicationId = "com.example.sandmarket12"
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 103
+        versionName = "10.3"
+    }
+    signingConfigs {
+        release {
+            keyAlias = "release"
+            storeFile file("release.jks")
+        }
+    }
+}

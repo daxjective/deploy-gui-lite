@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "plumbakery11-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "plumbakery11-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "plumbakery11-00000"
+        }
+      }
+    }
+  }
+}

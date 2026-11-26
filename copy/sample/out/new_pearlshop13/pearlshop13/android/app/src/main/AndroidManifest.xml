@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="진주상회">
+    <intent-filter>
+      <data android:scheme="https"/>
+      <data android:scheme="pearlshop13"/>
+      <data android:host="pearlshop13.example.link"/>
+    </intent-filter>
+  </application>
+</manifest>

@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">민트마켓</string>
+  <string name="app_deeplink_scheme">mintmarket04</string>
+</resources>

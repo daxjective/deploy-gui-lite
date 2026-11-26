@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "coralshop06-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "coralshop06-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "coralshop06-00000"
+        }
+      }
+    }
+  }
+}

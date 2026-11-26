@@ -1,0 +1,2 @@
+I/flutter: 📊 Analytics event: app_open
+# sunnyfarm03 android PASS app_open=1 screen=1 fail=0

@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "sandmarket12-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "sandmarket12-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "sandmarket12-00000"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mintmarket04-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "mintmarket04-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mintmarket04-00000"
+        }
+      }
+    }
+  }
+}

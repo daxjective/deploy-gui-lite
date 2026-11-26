@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="코랄샵">
+    <intent-filter>
+      <data android:scheme="https"/>
+      <data android:scheme="coralshop06"/>
+      <data android:host="coralshop06.example.link"/>
+    </intent-filter>
+  </application>
+</manifest>

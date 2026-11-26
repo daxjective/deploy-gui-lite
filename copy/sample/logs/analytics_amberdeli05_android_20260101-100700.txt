@@ -1,0 +1,2 @@
+I/flutter: 📊 Analytics event: app_open
+(중간에 멈춤, 판정 줄 없음)

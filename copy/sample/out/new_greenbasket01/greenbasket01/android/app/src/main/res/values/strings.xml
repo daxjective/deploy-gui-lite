@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">초록바구니</string>
+  <string name="app_deeplink_scheme">greenbasket01</string>
+</resources>

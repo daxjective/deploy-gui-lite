@@ -1,0 +1,2 @@
+PRODUCT_BUNDLE_IDENTIFIER = com.example.amberdeli05;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.amberdeli05.RunnerTests;

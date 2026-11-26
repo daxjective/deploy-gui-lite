@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="초록바구니">
+    <intent-filter>
+      <data android:scheme="https"/>
+      <data android:scheme="greenbasket01"/>
+      <data android:host="greenbasket01.example.link"/>
+    </intent-filter>
+  </application>
+</manifest>

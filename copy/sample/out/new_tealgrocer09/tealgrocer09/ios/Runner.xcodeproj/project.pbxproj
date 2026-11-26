@@ -1,0 +1,2 @@
+PRODUCT_BUNDLE_IDENTIFIER = com.example.tealgrocer09;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.tealgrocer09.RunnerTests;

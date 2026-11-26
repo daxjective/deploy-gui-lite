@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="청록식료">
+    <intent-filter>
+      <data android:scheme="https"/>
+      <data android:scheme="tealgrocer09"/>
+      <data android:host="tealgrocer09.example.link"/>
+    </intent-filter>
+  </application>
+</manifest>

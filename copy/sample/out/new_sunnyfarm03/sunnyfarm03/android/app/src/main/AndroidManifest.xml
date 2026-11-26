@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="해맑은농장">
+    <intent-filter>
+      <data android:scheme="https"/>
+      <data android:scheme="sunnyfarm03"/>
+      <data android:host="sunnyfarm03.example.link"/>
+    </intent-filter>
+  </application>
+</manifest>

@@ -1,0 +1,2 @@
+PRODUCT_BUNDLE_IDENTIFIER = com.example.olivefarm10;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.olivefarm10.RunnerTests;

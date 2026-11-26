@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pearlshop13-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "pearlshop13-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pearlshop13-00000"
+        }
+      }
+    }
+  }
+}

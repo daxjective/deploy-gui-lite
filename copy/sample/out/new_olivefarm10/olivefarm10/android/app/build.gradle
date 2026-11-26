@@ -1,0 +1,16 @@
+android {
+    namespace = "com.example.olivefarm10"
+    defaultConfig {
+        applicationId = "com.example.olivefarm10"
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 102
+        versionName = "10.2"
+    }
+    signingConfigs {
+        release {
+            keyAlias = "release"
+            storeFile file("release.jks")
+        }
+    }
+}

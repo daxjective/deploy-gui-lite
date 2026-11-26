@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">피치가든</string>
+  <string name="app_deeplink_scheme">peachgarden08</string>
+</resources>

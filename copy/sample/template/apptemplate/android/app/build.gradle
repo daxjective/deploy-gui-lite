@@ -1,0 +1,16 @@
+android {
+    namespace = "com.example.apptemplate"
+    defaultConfig {
+        applicationId = "com.example.apptemplate"
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 100
+        versionName = "10.0"
+    }
+    signingConfigs {
+        release {
+            keyAlias = "release"
+            storeFile file("release.jks")
+        }
+    }
+}

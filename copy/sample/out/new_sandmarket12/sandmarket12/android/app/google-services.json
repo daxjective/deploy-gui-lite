@@ -1,0 +1,14 @@
+{
+  "project_info": {
+    "project_id": "sandmarket12-00000"
+  },
+  "client": [
+    {
+      "client_info": {
+        "android_client_info": {
+          "package_name": "com.example.sandmarket12"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+shop_id,결과,실패수,실패 항목
+greenbasket01,PASS,0,
+blueharbor02,PASS,0,
+sunnyfarm03,PASS,0,
+mintmarket04,FAIL,5,"build.gradle versionName: 실제[10.1] 기대[10.2] / build.gradle versionCode: 실제[101] 기대[102] / Info.plist 버전(CFBundleShortVersionString): 실제[10.1] 기대[10.2] / Info.plist 빌드(CFBundleVersion): 실제[10.1] 기대[10.2] / pubspec.yaml version: 실제[10.1.0+101] 기대[10.2.0+102]"
+amberdeli05,PASS,0,
+coralshop06,PASS,0,
+peachgarden08,PASS,0,
+tealgrocer09,PASS,0,
+olivefarm10,PASS,0,
+plumbakery11,PASS,0,
+sandmarket12,PASS,0,
+pearlshop13,PASS,0,

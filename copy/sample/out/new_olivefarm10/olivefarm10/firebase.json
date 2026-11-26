@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "olivefarm10-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "olivefarm10-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "olivefarm10-00000"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+PRODUCT_BUNDLE_IDENTIFIER = com.example.blueharbor02;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.blueharbor02.RunnerTests;

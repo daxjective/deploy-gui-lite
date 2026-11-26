@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "greenbasket01-00000"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "greenbasket01-00000"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "greenbasket01-00000"
+        }
+      }
+    }
+  }
+}

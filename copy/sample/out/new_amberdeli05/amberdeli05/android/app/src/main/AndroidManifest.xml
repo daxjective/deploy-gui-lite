@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:label="앰버델리">
+    <intent-filter>
+      <data android:scheme="https"/>
+      <data android:scheme="amberdeli05"/>
+      <data android:host="amberdeli05.example.link"/>
+    </intent-filter>
+  </application>
+</manifest>

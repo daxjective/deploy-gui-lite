@@ -1,0 +1,4 @@
+I/flutter: 📊 Analytics event: app_open
+I/flutter: 📊 Analytics screen: /home
+I/flutter: 📊 Analytics screen: /goods
+# blueharbor02 android PASS app_open=1 screen=2 fail=0

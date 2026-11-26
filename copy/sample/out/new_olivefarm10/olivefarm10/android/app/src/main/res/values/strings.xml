@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">올리브팜</string>
+  <string name="app_deeplink_scheme">olivefarm10</string>
+</resources>
